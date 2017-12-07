@@ -8,3 +8,4 @@ Welcome to the mphp wiki!
 * Gradient-based-leave-one-out gene selection
 * Leave-one-out calculation sequential forward selection
 * Fuzzy C-Means (clustering with feature coefficients = relevance)
+* SPCA
