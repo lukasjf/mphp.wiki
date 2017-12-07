@@ -9,3 +9,4 @@ Welcome to the mphp wiki!
 * Leave-one-out calculation sequential forward selection
 * Fuzzy C-Means (clustering with feature coefficients = relevance)
 * SPCA
+* non-linear feature extraction (manifold)
